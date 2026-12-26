@@ -4,6 +4,8 @@ Application web de gestion du parcours complet d'un projet incubé au **CIAT de 
 
 > Projet 2 de l'évaluation pratique du cours d'IA générative : « Plateforme de gestion de l'incubateur ».
 
+![CI](https://github.com/Elhadj220/-Plateforme-de-gestion-de-l-incubateur-/actions/workflows/ci.yml/badge.svg)
+
 ## Fonctionnalités
 
 | Besoin du sujet | Réalisation |
@@ -34,8 +36,9 @@ Garde-fous : aucune donnée d'identification envoyée (pseudonymisation), consig
 ## Installation locale
 
 ```bash
-cd application
-npm install
+git clone https://github.com/Elhadj220/-Plateforme-de-gestion-de-l-incubateur-.git incub-isep
+cd incub-isep
+npm ci
 copy .env.example .env      # Windows (cp sous Linux/macOS) puis renseigner GEMINI_API_KEY
 npm start                   # http://localhost:3000
 ```
@@ -62,7 +65,7 @@ Toutes les personnes et tous les projets du jeu de données sont **fictifs**. Le
 ## Arborescence
 
 ```
-application/
+incub-isep/
 ├── server.js                 Point d'entrée (initialisation de la base puis démarrage)
 ├── src/
 │   ├── app.js                Configuration Express, sécurité, routes, erreurs
@@ -80,7 +83,7 @@ application/
 
 ## Déploiement (Render, offre gratuite)
 
-1. Publier le dossier `application/` sur un dépôt GitHub.
+1. Dupliquer ce dépôt sur GitHub.
 2. Sur <https://render.com> : **New → Blueprint**, choisir le dépôt (le fichier `render.yaml` est détecté).
 3. Renseigner `GEMINI_API_KEY` dans les variables d'environnement ; `SESSION_SECRET` est généré automatiquement.
 4. Le lien public est de la forme `https://incub-isep.onrender.com`.

@@ -4,7 +4,7 @@ Application web de gestion du parcours complet d'un projet incubé au **CIAT de 
 
 > Projet 2 de l'évaluation pratique du cours d'IA générative : « Plateforme de gestion de l'incubateur ».
 
-![CI](https://github.com/Elhadj220/-Plateforme-de-gestion-de-l-incubateur-/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Elhadj220/incub-isep/actions/workflows/ci.yml/badge.svg)
 
 ## Fonctionnalités
 
@@ -36,7 +36,7 @@ Garde-fous : aucune donnée d'identification envoyée (pseudonymisation), consig
 ## Installation locale
 
 ```bash
-git clone https://github.com/Elhadj220/-Plateforme-de-gestion-de-l-incubateur-.git incub-isep
+git clone https://github.com/Elhadj220/incub-isep.git
 cd incub-isep
 npm ci
 copy .env.example .env      # Windows (cp sous Linux/macOS) puis renseigner GEMINI_API_KEY
